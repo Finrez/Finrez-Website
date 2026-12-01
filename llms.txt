@@ -1,0 +1,93 @@
+# Finrez
+
+> Finrez is a design and development studio for founders. Brand identity, websites and digital products — designed and built by the same two people, start to finish.
+
+Finrez LLC was founded by Sean Finn (Cofounder, Creative Director) and Giancarlo Alvarez (Cofounder, Account Director). Clients work directly with the founders from the first call through launch.
+
+## Services
+
+- Brand identity: naming, logos, visual identity systems, brand guidelines, packaging and out-of-home.
+- Websites: design and development in Webflow, Framer or code (React and Next.js), hosted on Vercel.
+- Products: web and iOS product design, from UX through production UI; builds in SwiftUI with Supabase.
+
+## How engagements work
+
+1. Intro call — thirty minutes on what you're building and what a win looks like. Free.
+2. Proposal — a clear scope, timeline and fixed quote shaped to the project and budget.
+3. Kickoff — work starts in days, with regular check-ins and async updates over Slack.
+
+Pricing is quoted per project after the intro call; clients own all design files, source code and assets once paid for. Finrez works with early-stage startups as well as established businesses.
+
+## Case studies
+
+- [Union County Rugby Mudturtles](https://www.finrez.xyz/mudturtles): A website, brand system and season hub for an amateur rugby club in Union County, New Jersey. Industry: Sports. Deliverables: Branding, Web Design, Product Design.
+- [Solis & Murphy](https://www.finrez.xyz/solis-murphy): A bilingual (English/Spanish) website redesign for an immigration and Family Court law firm on Long Island and in Queens. Industry: Legal. Deliverables: Web Design, Development, Brand Assets.
+- [MiNDED](https://www.finrez.xyz/minded): Brand identity, packaging, digital and out-of-home for a migraine relief supplement. Industry: Health & Wellness. Deliverables: Branding, Packaging.
+- [Vesperia Films](https://www.finrez.xyz/vesperia-films): A cinematic website for an independent film studio, designed and built end to end. Industry: Film & Entertainment. Deliverables: Web Design, Web Development.
+- [Lightspeed](https://www.finrez.xyz/lightspeed): A brand design language and UI system for a high-speed internet provider. Industry: Telecom. Deliverables: Brand Identity, UI Design.
+- [RockBridge](https://www.finrez.xyz/rockbridge): Brand guidelines, a refreshed mark and a digital design system for a property management company. Industry: Real Estate. Deliverables: Branding, Web Design.
+
+## Case study details
+
+### Union County Rugby Mudturtles
+
+A website, brand system and season hub for Union County Mudturtles RFC, a club with over 50 years of rugby in Union County, New Jersey. Registration, season dues, game-day alerts and Saturday availability now live in one place, under one identity — from the crest on the kit to the button that says you’re in.
+
+Outcome: Brand guidelines, a refreshed logo and kit, a rebuilt website with registration, Stripe dues and team-based alerts, and a Season Hub with real household accounts, private player photos and role-based views for players, coaches and admins. One account covers a family, and from sign-up on, the week comes down to one tap: In.
+
+### Solis & Murphy
+
+A bilingual website for Solis & Murphy Law Group, immigration and Family Court attorneys in Westbury, Long Island and Forest Hills, Queens. The firm’s founder came to the United States from Peru as a child, then worked inside the immigration system as a Judicial Law Clerk and an Asylum Officer. The redesign puts that story first, sorts the firm’s work by the situations clients are actually in, and reads in English or Spanish from the first line.
+
+Outcome: A bilingual homepage built around the firm’s story, a situation-first guide to its services, and a refreshed set of brand assets — logo lockups for light and dark backgrounds and a seal favicon in the firm’s stamp red. The design is rebuilt on Squarespace so the firm can keep editing its own text, photos and offices, with custom blocks only where the layout needs them.
+
+### MiNDED
+
+Brand identity design for a migraine relief supplement — from naming and visual identity to packaging, digital, and out-of-home. The goal was to move away from clinical, pharmaceutical conventions and create something that felt calming, personal, and shelf-ready in the wellness space.
+
+Outcome: The brand launched across packaging, digital, and out-of-home. Every asset — wordmark, color system, typeface pairing, packaging structure, and social templates — was delivered production-ready. The packaging shown is conceptual, designed to demonstrate full shelf and e-commerce viability, and is available for immediate production.
+
+### Vesperia Films
+
+A web experience for an independent film studio — crafting a digital presence as cinematic as the films themselves. Every design decision, from typography to motion, was built to feel like an extension of the studio's creative vision rather than a standard portfolio template.
+
+Outcome: The site was designed and developed end-to-end — visual design, interaction design, and build — and is live at vesperiafilms.com . Every transition, hover state, and typographic choice was made to feel intentional — an extension of the studio's sensibility, not a template adapted to fit it.
+
+### Lightspeed
+
+A brand design language for high-speed internet — building a bold visual identity that communicates speed, reliability, and modernity. From the wordmark and iconography to UI components and out-of-home advertising, every touchpoint was designed to feel fast, trustworthy, and unmistakably Lightspeed.
+
+Outcome: The full brand system — wordmark, color, typography, iconography, UI component library, and out-of-home templates — was delivered as a production-ready brand guidelines document. The system was built to scale: any designer or vendor can pick it up and extend it without needing to re-establish the visual logic from scratch.
+
+### RockBridge
+
+Bringing a trusted brand to property management — extending a legacy identity into a modern, professional design system. The work spanned brand guidelines, digital touchpoints, and collateral designed to communicate stability and expertise to both homeowners and investors.
+
+Outcome: Brand guidelines, a refreshed mark, a full digital design system, and collateral templates were delivered production-ready. The brand now reads at the level their service has always operated at — giving the team something they can hand to any vendor or use in any pitch without needing to explain or apologize for it.
+
+## FAQ
+
+**What does your design process look like?**
+We start with discovery to understand your goals, then move into design iterations with regular check-ins. We share work async via Slack, ensuring you're always in the loop.
+
+**Who owns the files and code?**
+You do. Once the work is paid for, the design files, source code, and assets are yours — no licensing fees and no lock-in.
+
+**What tools do you build in?**
+Figma for design; Webflow, Framer, or code (React and Next.js) for websites; SwiftUI for iOS apps; Supabase and Vercel for data and hosting. We pick whatever fits your team and what you'll maintain after launch, and we use AI tools like Claude and Midjourney to move faster — every decision is still ours.
+
+**How much does a project cost?**
+It depends on the scope, so we quote each project after an intro call. You get a fixed price up front, with no surprises, and you own everything we make.
+
+**Do you work with early stage start-ups?**
+Absolutely. We love working with early-stage startups. Every project is scoped to where you are, so you get senior design and engineering without paying for more than you need.
+
+**What's your availability for new projects?**
+We're currently taking on new projects. Book an intro call or email hello@finrez.xyz and tell us about your timeline.
+
+## Contact
+
+- Email: hello@finrez.xyz
+- Book an intro call: https://calendar.app.google/TFGvMmiU7dCNUUAg9
+- LinkedIn: https://linkedin.com/company/finrez
+- Website: https://www.finrez.xyz/
