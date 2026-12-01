@@ -2846,7 +2846,5 @@ ul { list-style: none; }
   .work-tile:nth-child(6):last-child .work-tile-media { aspect-ratio: 1440 / 800; }
 }
 
-/* Mobile hero: headline only, no instruction line */
-@media (max-width: 809px) {
-  .hero-hint { display: none; }
-}
+/* Hero: headline only, no instruction line */
+.hero-hint { display: none; }
