@@ -733,7 +733,7 @@ if (window.matchMedia('(max-width: 809px)').matches) {
     'vesperia-films': { name: 'Vesperia Films', n: 10, tags: { brand: [2, 3, 4, 5, 6, 8, 9, 10], website: [1, 7] } },
     'rockbridge':     { name: 'RockBridge',     n: 10, tags: { brand: [1, 2, 4, 6, 7, 9, 10], website: [3, 5, 8] } },
     'mudturtles':     { name: 'Union County Rugby Mudturtles', n: 10, tags: { brand: [1, 3, 4], website: [2, 5, 6, 7], product: [8, 9, 10] } },
-    'solis-murphy':   { name: 'Solis & Murphy', n: 10, tags: { brand: [1, 10], website: [2, 3, 4, 5, 6, 7, 8, 9] } },
+    'solis-murphy':   { name: 'Solis & Murphy', n: 10, vector: [1, 10], tags: { brand: [1, 10], website: [2, 3, 4, 5, 6, 7, 8, 9] } },
   };
   const LABELS = { product: 'Product design', website: 'Website', brand: 'Brand identity' };
   const IMAGES = [];
@@ -742,7 +742,7 @@ if (window.matchMedia('(max-width: 809px)').matches) {
     for (let i = 1; i <= p.n; i++) {
       const tags = Object.keys(p.tags).filter(t => p.tags[t].includes(i));
       const kind = ['product', 'website', 'brand'].find(t => tags.includes(t)) || 'brand';
-      IMAGES.push({ base: `images/${slug}-${i}`, href: `/${slug}`, name: p.name, label: LABELS[kind], tags });
+      IMAGES.push({ base: `images/${slug}-${i}`, vector: (p.vector || []).includes(i), href: `/${slug}`, name: p.name, label: LABELS[kind], tags });
     }
   });
 
@@ -895,7 +895,7 @@ if (window.matchMedia('(max-width: 809px)').matches) {
         if (!el.hasAttribute('aria-label')) el.setAttribute('aria-label', `${item.name}: ${item.label}`);
 
         world.appendChild(el);
-        const card = { el, img, base: item.base, loaded: false, href: item.href, w, h, r: R, lat: lat * DEG, lon: lon * DEG, latDeg: lat, lonDeg: lon, tags: item.tags, opacity: -1, hover: false };
+        const card = { el, img, base: item.base, vector: item.vector, loaded: false, href: item.href, w, h, r: R, lat: lat * DEG, lon: lon * DEG, latDeg: lat, lonDeg: lon, tags: item.tags, opacity: -1, hover: false };
         applyCard(card);
         cards.push(card);
       }
@@ -964,9 +964,13 @@ if (window.matchMedia('(max-width: 809px)').matches) {
       if (o > 0 && !c.loaded) {
         c.loaded = true;
         // Perspective renders frames near the edges larger than their CSS width
-        c.img.sizes = `${Math.round(c.w * 1.6)}px`;
-        c.img.srcset = `${c.base}-240w.webp 240w, ${c.base}-480w.webp 480w`;
-        c.img.src = `${c.base}-480w.webp`;
+        if (c.vector) {
+          c.img.src = `${c.base}.svg`;               // vector panel: sharp at any size
+        } else {
+          c.img.sizes = `${Math.round(c.w * 1.6)}px`;
+          c.img.srcset = `${c.base}-240w.webp 240w, ${c.base}-480w.webp 480w`;
+          c.img.src = `${c.base}-480w.webp`;
+        }
       }
       if (Math.abs(o - c.opacity) > 0.01) {
         c.opacity = o;
