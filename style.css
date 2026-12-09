@@ -2567,7 +2567,10 @@ ul { list-style: none; }
 @media (max-width: 809px) {
   .work-grid { grid-template-columns: 1fr; gap: 40px; margin-top: 32px; }
   .work-tile, .work-tile:nth-child(n) { grid-column: auto; }
-  .work-tile-media, .work-tile:nth-child(1) .work-tile-media { height: auto; aspect-ratio: 4 / 3; border-radius: 12px; }
+  /* :nth-child(n) matches every tile and carries the same weight as the
+     desktop :nth-child(1) / :nth-child(n+4) height rules, so every project
+     image on a phone gets the same 4:3 frame. */
+  .work-tile-media, .work-tile:nth-child(n) .work-tile-media { height: auto; aspect-ratio: 4 / 3; border-radius: 12px; }
   .work-tile-meta { grid-template-columns: 1fr; margin-top: 14px; }
   .work-tile-tags { order: -1; }
   .work-tile-name { font-size: 1.25rem; }
