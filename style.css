@@ -2494,6 +2494,11 @@ ul { list-style: none; }
 .work-tile:nth-child(n+4) { grid-column: span 4; }             /* then a row of three */
 .work-tile:nth-child(n+4) .work-tile-media { height: clamp(240px, 24vw, 360px); }
 .work-tile:nth-child(1) .work-tile-media { height: auto; aspect-ratio: 1440 / 800; }
+@media (min-width: 810px) {
+  /* Seventh project closes the grid at full width, mirroring the lead tile */
+  .work-tile:nth-child(7):last-child { grid-column: span 12; }
+  .work-tile:nth-child(7):last-child .work-tile-media { height: auto; aspect-ratio: 1440 / 800; }
+}
 .work-tile-media {
   position: relative;
   height: clamp(300px, 34vw, 480px);

@@ -20,6 +20,7 @@ Pricing is quoted per project after the intro call; clients own all design files
 
 ## Case studies
 
+- [Command Center](https://www.finrez.xyz/command-center): Finrez's own agentic workflow platform, designed and built end to end: brand identity, marketing site (runcommandcenter.com), web app and native iPhone, iPad and Mac apps. Industry: AI Software. Deliverables: Brand Identity, Web Design, Product Design, Development.
 - [Union County Rugby Mudturtles](https://www.finrez.xyz/mudturtles): A website, brand system and season hub for an amateur rugby club in Union County, New Jersey. Industry: Sports. Deliverables: Branding, Web Design, Product Design.
 - [Solis & Murphy](https://www.finrez.xyz/solis-murphy): A bilingual (English/Spanish) website redesign for an immigration and Family Court law firm on Long Island and in Queens. Industry: Legal. Deliverables: Web Design, Development, Brand Assets.
 - [MiNDED](https://www.finrez.xyz/minded): Brand identity, website, packaging and out-of-home for a migraine relief supplement. Industry: Health & Wellness. Deliverables: Branding, Web Design, Packaging.
@@ -28,6 +29,12 @@ Pricing is quoted per project after the intro call; clients own all design files
 - [RockBridge](https://www.finrez.xyz/rockbridge): Brand guidelines, a refreshed mark and a digital design system for a property management company. Industry: Real Estate. Deliverables: Branding, Web Design.
 
 ## Case study details
+
+### Command Center
+
+Command Center is Finrez's own product: an agentic workflow platform where AI agents do the research, writing, follow-ups and outreach, and nothing goes out until the user approves it. Finrez took it from a rough idea to a brand identity, a marketing site, a web app and native SwiftUI apps for iPhone, iPad and Mac. The mark is a ring that opens into a C; its red piece slides out when something needs approval. Every team gets a Chief of Staff agent that plans the job, a Hire section for ready-made agents, and a Review queue where every email, report and call waits for a yes.
+
+Outcome: One system from first sketch to the App Store: brand, marketing site, web app and native apps, designed and built by the same small team. Built first to run Finrez's own outreach, Command Center is now a product in its own right.
 
 ### Union County Rugby Mudturtles
 
